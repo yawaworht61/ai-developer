@@ -1,0 +1,489 @@
+date,type,category,description,amount
+2026-01-01,income,salary,Monthly salary,20150000
+2026-01-01,expense,food,Breakfast,70000
+2026-01-01,expense,transport,Public transport,50000
+2026-01-02,expense,housing,Monthly housing payment,3235000
+2026-01-02,expense,transport,Ride hailing,15000
+2026-01-03,expense,education,Learning material,395000
+2026-01-03,expense,groceries,Weekly groceries,275000
+2026-01-03,expense,utilities,Electricity and water bill,665000
+2026-01-04,expense,food,Meal outside,110000
+2026-01-04,expense,internet_phone,Internet and phone bill,355000
+2026-01-05,expense,debt_repayment,Debt repayment,2310000
+2026-01-05,expense,entertainment,Hobby activity,335000
+2026-01-05,expense,food,Meal outside,75000
+2026-01-05,expense,transport,Parking,50000
+2026-01-06,expense,food,Lunch,65000
+2026-01-06,expense,groceries,Fresh food and staples,185000
+2026-01-06,expense,subscriptions,Digital subscriptions,185000
+2026-01-07,expense,food,Meal outside,35000
+2026-01-07,expense,transport,Public transport,70000
+2026-01-08,expense,bank_fees,Bank and admin fees,30000
+2026-01-08,expense,food,Dinner,70000
+2026-01-08,expense,shopping,Online shopping,65000
+2026-01-09,expense,food,Meal outside,40000
+2026-01-09,expense,transport,Parking,45000
+2026-01-10,expense,food,Lunch,70000
+2026-01-10,expense,groceries,Daily supplies,275000
+2026-01-12,expense,food,Coffee and snacks,65000
+2026-01-12,expense,transport,Ride hailing,35000
+2026-01-13,expense,food,Lunch,35000
+2026-01-13,expense,health,Clinic visit,50000
+2026-01-13,expense,transport,Parking,40000
+2026-01-14,expense,food,Meal outside,60000
+2026-01-15,expense,food,Breakfast,60000
+2026-01-15,expense,savings_transfer,Monthly savings transfer,2510000
+2026-01-15,expense,transport,Public transport,40000
+2026-01-16,expense,food,Meal outside,30000
+2026-01-16,expense,transport,Public transport,15000
+2026-01-16,expense,vehicle,Fuel,390000
+2026-01-17,expense,food,Breakfast,100000
+2026-01-17,expense,groceries,Household supplies,215000
+2026-01-18,expense,food,Breakfast,85000
+2026-01-18,expense,groceries,Daily supplies,275000
+2026-01-18,expense,shopping,Household item,75000
+2026-01-19,expense,food,Lunch,40000
+2026-01-19,expense,personal_care,Haircut,85000
+2026-01-19,expense,transport,Public transport,40000
+2026-01-20,expense,food,Dinner,90000
+2026-01-20,expense,transport,Ride hailing,10000
+2026-01-21,expense,food,Breakfast,35000
+2026-01-21,expense,gifts_donations,Donation,190000
+2026-01-21,expense,transport,Local transport,55000
+2026-01-22,expense,groceries,Daily supplies,220000
+2026-01-22,expense,miscellaneous,Miscellaneous purchase,250000
+2026-01-22,expense,transport,Public transport,55000
+2026-01-22,expense,vehicle,Fuel,240000
+2026-01-23,expense,entertainment,Movie or event,90000
+2026-01-23,expense,food,Lunch,35000
+2026-01-23,expense,groceries,Daily supplies,225000
+2026-01-23,expense,transport,Parking,35000
+2026-01-24,expense,food,Coffee and snacks,50000
+2026-01-24,expense,vehicle,Fuel,155000
+2026-01-26,expense,transport,Ride hailing,35000
+2026-01-27,expense,entertainment,Hobby activity,115000
+2026-01-27,expense,food,Breakfast,45000
+2026-01-27,expense,transport,Local transport,50000
+2026-01-27,expense,vehicle,Vehicle maintenance,210000
+2026-01-28,expense,food,Dinner,50000
+2026-01-28,expense,transport,Public transport,65000
+2026-01-29,expense,personal_care,Toiletries,175000
+2026-01-29,expense,shopping,Clothing,820000
+2026-01-29,expense,transport,Parking,45000
+2026-01-30,expense,food,Breakfast,60000
+2026-01-30,expense,transport,Local transport,20000
+2026-01-31,expense,food,Lunch,45000
+2026-01-31,expense,health,Health supplies,55000
+2026-02-01,income,salary,Monthly salary,19850000
+2026-02-01,expense,groceries,Fresh food and staples,135000
+2026-02-01,expense,shopping,Online shopping,555000
+2026-02-02,expense,food,Coffee and snacks,35000
+2026-02-02,expense,groceries,Weekly groceries,140000
+2026-02-02,expense,housing,Monthly housing payment,3180000
+2026-02-02,expense,transport,Local transport,45000
+2026-02-03,expense,food,Lunch,40000
+2026-02-03,expense,transport,Public transport,15000
+2026-02-03,expense,utilities,Electricity and water bill,655000
+2026-02-04,expense,food,Breakfast,50000
+2026-02-04,expense,internet_phone,Internet and phone bill,360000
+2026-02-04,expense,shopping,Household item,1970000
+2026-02-04,expense,transport,Public transport,10000
+2026-02-05,expense,debt_repayment,Debt repayment,2270000
+2026-02-05,expense,food,Coffee and snacks,70000
+2026-02-05,expense,health,Medicine,160000
+2026-02-05,expense,transport,Local transport,50000
+2026-02-06,expense,entertainment,Movie or event,260000
+2026-02-06,expense,food,Meal outside,35000
+2026-02-06,expense,subscriptions,Digital subscriptions,180000
+2026-02-06,expense,transport,Public transport,30000
+2026-02-06,expense,vehicle,Vehicle maintenance,1175000
+2026-02-07,expense,food,Lunch,60000
+2026-02-08,expense,bank_fees,Bank and admin fees,30000
+2026-02-08,expense,education,Learning material,345000
+2026-02-08,expense,food,Lunch,110000
+2026-02-08,expense,gifts_donations,Gift,360000
+2026-02-08,expense,shopping,Clothing,340000
+2026-02-09,expense,food,Dinner,135000
+2026-02-09,expense,shopping,Online shopping,1655000
+2026-02-09,expense,transport,Local transport,10000
+2026-02-10,income,freelance,Project income,1700000
+2026-02-10,expense,food,Coffee and snacks,50000
+2026-02-10,expense,shopping,Online shopping,545000
+2026-02-10,expense,transport,Ride hailing,20000
+2026-02-11,expense,food,Coffee and snacks,40000
+2026-02-11,expense,groceries,Weekly groceries,155000
+2026-02-11,expense,transport,Local transport,15000
+2026-02-12,expense,food,Dinner,35000
+2026-02-12,expense,shopping,Clothing,700000
+2026-02-12,expense,transport,Parking,75000
+2026-02-13,expense,food,Meal outside,80000
+2026-02-13,expense,transport,Parking,70000
+2026-02-14,expense,entertainment,Streaming top up,650000
+2026-02-15,expense,food,Meal outside,40000
+2026-02-15,expense,savings_transfer,Monthly savings transfer,2490000
+2026-02-15,expense,vehicle,Vehicle maintenance,1120000
+2026-02-16,expense,transport,Public transport,15000
+2026-02-17,expense,food,Coffee and snacks,115000
+2026-02-17,expense,groceries,Fresh food and staples,245000
+2026-02-17,expense,transport,Ride hailing,15000
+2026-02-17,expense,vehicle,Fuel,1235000
+2026-02-18,expense,food,Coffee and snacks,85000
+2026-02-18,expense,groceries,Fresh food and staples,320000
+2026-02-18,expense,transport,Local transport,30000
+2026-02-19,expense,entertainment,Streaming top up,335000
+2026-02-19,expense,food,Breakfast,150000
+2026-02-19,expense,health,Clinic visit,70000
+2026-02-19,expense,transport,Parking,50000
+2026-02-20,expense,groceries,Household supplies,310000
+2026-02-20,expense,shopping,Household item,1660000
+2026-02-21,expense,food,Lunch,65000
+2026-02-21,expense,shopping,Clothing,865000
+2026-02-22,expense,entertainment,Streaming top up,230000
+2026-02-22,expense,food,Coffee and snacks,60000
+2026-02-23,expense,entertainment,Movie or event,375000
+2026-02-23,expense,food,Meal outside,60000
+2026-02-23,expense,transport,Public transport,35000
+2026-02-24,expense,food,Coffee and snacks,35000
+2026-02-24,expense,transport,Local transport,40000
+2026-02-25,expense,groceries,Household supplies,305000
+2026-02-25,expense,personal_care,Toiletries,40000
+2026-02-25,expense,transport,Ride hailing,40000
+2026-02-26,expense,food,Lunch,100000
+2026-02-26,expense,gifts_donations,Family support,60000
+2026-02-26,expense,miscellaneous,Miscellaneous purchase,135000
+2026-02-26,expense,personal_care,Personal care,285000
+2026-02-26,expense,transport,Local transport,15000
+2026-02-27,expense,food,Coffee and snacks,100000
+2026-02-27,expense,shopping,Personal item,280000
+2026-02-27,expense,transport,Public transport,40000
+2026-02-27,expense,vehicle,Fuel,320000
+2026-02-28,expense,food,Dinner,55000
+2026-02-28,expense,groceries,Weekly groceries,245000
+2026-02-28,expense,vehicle,Vehicle maintenance,515000
+2026-03-01,income,salary,Monthly salary,19950000
+2026-03-01,expense,food,Breakfast,85000
+2026-03-01,expense,miscellaneous,Small repair,300000
+2026-03-02,expense,housing,Monthly housing payment,3215000
+2026-03-02,expense,miscellaneous,Small repair,85000
+2026-03-02,expense,transport,Local transport,55000
+2026-03-03,expense,food,Meal outside,45000
+2026-03-03,expense,groceries,Household supplies,240000
+2026-03-03,expense,health,Clinic visit,540000
+2026-03-03,expense,transport,Local transport,25000
+2026-03-03,expense,utilities,Electricity and water bill,635000
+2026-03-04,expense,food,Breakfast,45000
+2026-03-04,expense,groceries,Daily supplies,230000
+2026-03-04,expense,internet_phone,Internet and phone bill,345000
+2026-03-04,expense,transport,Local transport,35000
+2026-03-04,expense,vehicle,Fuel,175000
+2026-03-05,expense,debt_repayment,Debt repayment,2275000
+2026-03-06,expense,food,Meal outside,80000
+2026-03-06,expense,subscriptions,Digital subscriptions,185000
+2026-03-07,expense,entertainment,Streaming top up,200000
+2026-03-07,expense,food,Breakfast,45000
+2026-03-07,expense,shopping,Household item,475000
+2026-03-08,expense,bank_fees,Bank and admin fees,30000
+2026-03-08,expense,education,Book,95000
+2026-03-08,expense,food,Dinner,140000
+2026-03-08,expense,shopping,Personal item,495000
+2026-03-09,expense,food,Coffee and snacks,45000
+2026-03-09,expense,transport,Public transport,40000
+2026-03-10,income,freelance,Project income,450000
+2026-03-10,expense,food,Coffee and snacks,30000
+2026-03-10,expense,groceries,Daily supplies,140000
+2026-03-10,expense,transport,Parking,20000
+2026-03-11,expense,food,Lunch,40000
+2026-03-11,expense,groceries,Daily supplies,170000
+2026-03-11,expense,shopping,Clothing,705000
+2026-03-11,expense,transport,Parking,45000
+2026-03-12,expense,food,Lunch,85000
+2026-03-12,expense,gifts_donations,Donation,165000
+2026-03-13,expense,transport,Parking,40000
+2026-03-15,expense,savings_transfer,Monthly savings transfer,2525000
+2026-03-16,expense,entertainment,Hangout,70000
+2026-03-16,expense,food,Dinner,80000
+2026-03-16,expense,transport,Ride hailing,35000
+2026-03-17,expense,food,Coffee and snacks,45000
+2026-03-17,expense,transport,Parking,30000
+2026-03-18,expense,food,Meal outside,60000
+2026-03-18,expense,groceries,Household supplies,385000
+2026-03-18,expense,transport,Public transport,35000
+2026-03-19,expense,food,Coffee and snacks,55000
+2026-03-20,income,reimbursement,Expense reimbursement,500000
+2026-03-20,expense,entertainment,Hangout,125000
+2026-03-20,expense,food,Meal outside,130000
+2026-03-20,expense,transport,Ride hailing,25000
+2026-03-21,expense,food,Meal outside,55000
+2026-03-21,expense,health,Clinic visit,325000
+2026-03-22,expense,vehicle,Vehicle maintenance,305000
+2026-03-23,expense,food,Dinner,30000
+2026-03-23,expense,shopping,Personal item,335000
+2026-03-24,expense,food,Coffee and snacks,110000
+2026-03-24,expense,groceries,Daily supplies,310000
+2026-03-24,expense,health,Clinic visit,460000
+2026-03-24,expense,transport,Local transport,10000
+2026-03-25,expense,food,Coffee and snacks,70000
+2026-03-25,expense,groceries,Daily supplies,105000
+2026-03-25,expense,transport,Local transport,35000
+2026-03-26,expense,food,Meal outside,50000
+2026-03-26,expense,groceries,Household supplies,350000
+2026-03-26,expense,transport,Local transport,40000
+2026-03-27,expense,food,Coffee and snacks,55000
+2026-03-27,expense,transport,Parking,15000
+2026-03-28,expense,food,Dinner,55000
+2026-03-29,expense,entertainment,Hangout,255000
+2026-03-29,expense,food,Coffee and snacks,40000
+2026-03-29,expense,gifts_donations,Family support,55000
+2026-03-29,expense,vehicle,Fuel,215000
+2026-03-30,expense,personal_care,Toiletries,50000
+2026-03-30,expense,transport,Public transport,25000
+2026-03-31,expense,health,Medicine,165000
+2026-03-31,expense,transport,Parking,30000
+2026-04-01,income,salary,Monthly salary,19850000
+2026-04-01,expense,entertainment,Hangout,80000
+2026-04-01,expense,food,Dinner,60000
+2026-04-01,expense,transport,Ride hailing,55000
+2026-04-02,expense,food,Dinner,55000
+2026-04-02,expense,housing,Monthly housing payment,3160000
+2026-04-03,expense,food,Meal outside,55000
+2026-04-03,expense,transport,Local transport,15000
+2026-04-03,expense,utilities,Electricity and water bill,660000
+2026-04-04,expense,food,Meal outside,105000
+2026-04-04,expense,groceries,Fresh food and staples,170000
+2026-04-04,expense,internet_phone,Internet and phone bill,345000
+2026-04-05,expense,debt_repayment,Debt repayment,2230000
+2026-04-05,expense,food,Meal outside,70000
+2026-04-05,expense,personal_care,Personal care,155000
+2026-04-05,expense,vehicle,Parking and tolls,225000
+2026-04-06,expense,food,Dinner,65000
+2026-04-06,expense,subscriptions,Digital subscriptions,175000
+2026-04-06,expense,transport,Local transport,25000
+2026-04-07,expense,food,Breakfast,40000
+2026-04-07,expense,personal_care,Personal care,60000
+2026-04-07,expense,transport,Public transport,15000
+2026-04-08,expense,bank_fees,Bank and admin fees,30000
+2026-04-08,expense,education,Course payment,115000
+2026-04-08,expense,food,Meal outside,50000
+2026-04-08,expense,transport,Parking,25000
+2026-04-09,expense,education,Learning material,520000
+2026-04-09,expense,food,Meal outside,30000
+2026-04-09,expense,transport,Public transport,45000
+2026-04-10,expense,food,Dinner,35000
+2026-04-10,expense,groceries,Daily supplies,300000
+2026-04-10,expense,transport,Parking,10000
+2026-04-11,expense,food,Meal outside,60000
+2026-04-12,expense,gifts_donations,Gift,240000
+2026-04-13,expense,food,Dinner,65000
+2026-04-13,expense,groceries,Household supplies,100000
+2026-04-13,expense,shopping,Online shopping,220000
+2026-04-13,expense,transport,Parking,30000
+2026-04-14,expense,entertainment,Movie or event,100000
+2026-04-14,expense,food,Meal outside,40000
+2026-04-15,expense,food,Meal outside,110000
+2026-04-15,expense,savings_transfer,Monthly savings transfer,2480000
+2026-04-15,expense,transport,Local transport,35000
+2026-04-16,expense,food,Lunch,40000
+2026-04-16,expense,transport,Ride hailing,30000
+2026-04-17,expense,food,Breakfast,45000
+2026-04-17,expense,groceries,Weekly groceries,120000
+2026-04-17,expense,health,Health supplies,65000
+2026-04-18,expense,food,Lunch,100000
+2026-04-18,expense,groceries,Household supplies,175000
+2026-04-18,expense,miscellaneous,Unplanned item,30000
+2026-04-19,expense,food,Coffee and snacks,65000
+2026-04-20,expense,food,Coffee and snacks,35000
+2026-04-20,expense,transport,Parking,30000
+2026-04-21,expense,food,Breakfast,70000
+2026-04-21,expense,gifts_donations,Family support,45000
+2026-04-21,expense,transport,Ride hailing,45000
+2026-04-22,expense,food,Coffee and snacks,50000
+2026-04-22,expense,transport,Local transport,20000
+2026-04-22,expense,vehicle,Parking and tolls,210000
+2026-04-23,expense,food,Dinner,105000
+2026-04-23,expense,transport,Ride hailing,25000
+2026-04-24,expense,groceries,Household supplies,220000
+2026-04-24,expense,transport,Parking,45000
+2026-04-25,expense,food,Coffee and snacks,30000
+2026-04-25,expense,personal_care,Toiletries,210000
+2026-04-26,expense,education,Course payment,155000
+2026-04-26,expense,food,Coffee and snacks,70000
+2026-04-27,expense,food,Breakfast,100000
+2026-04-27,expense,transport,Parking,25000
+2026-04-28,expense,food,Dinner,115000
+2026-04-28,expense,health,Medicine,380000
+2026-04-28,expense,shopping,Personal item,65000
+2026-04-28,expense,transport,Ride hailing,10000
+2026-04-29,expense,food,Coffee and snacks,40000
+2026-04-29,expense,transport,Parking,15000
+2026-04-30,expense,food,Dinner,30000
+2026-04-30,expense,gifts_donations,Gift,50000
+2026-04-30,expense,transport,Ride hailing,30000
+2026-05-01,income,salary,Monthly salary,20150000
+2026-05-01,expense,food,Dinner,65000
+2026-05-01,expense,transport,Parking,20000
+2026-05-02,expense,entertainment,Hangout,225000
+2026-05-02,expense,food,Dinner,55000
+2026-05-02,expense,groceries,Household supplies,100000
+2026-05-02,expense,housing,Monthly housing payment,3190000
+2026-05-03,expense,food,Breakfast,40000
+2026-05-03,expense,utilities,Electricity and water bill,645000
+2026-05-03,expense,vehicle,Parking and tolls,115000
+2026-05-04,expense,food,Dinner,45000
+2026-05-04,expense,internet_phone,Internet and phone bill,360000
+2026-05-04,expense,transport,Parking,15000
+2026-05-05,expense,debt_repayment,Debt repayment,2290000
+2026-05-05,expense,transport,Parking,55000
+2026-05-06,expense,subscriptions,Digital subscriptions,175000
+2026-05-06,expense,transport,Local transport,25000
+2026-05-07,expense,food,Lunch,55000
+2026-05-07,expense,groceries,Daily supplies,140000
+2026-05-07,expense,shopping,Household item,1065000
+2026-05-07,expense,transport,Ride hailing,50000
+2026-05-08,expense,bank_fees,Bank and admin fees,30000
+2026-05-08,expense,food,Coffee and snacks,40000
+2026-05-08,expense,miscellaneous,Unplanned item,55000
+2026-05-08,expense,shopping,Household item,855000
+2026-05-08,expense,transport,Parking,65000
+2026-05-09,expense,education,Book,210000
+2026-05-09,expense,food,Meal outside,90000
+2026-05-10,income,freelance,Project income,4050000
+2026-05-10,expense,food,Coffee and snacks,40000
+2026-05-10,expense,vehicle,Vehicle maintenance,835000
+2026-05-11,expense,food,Dinner,45000
+2026-05-11,expense,groceries,Weekly groceries,165000
+2026-05-12,expense,food,Lunch,65000
+2026-05-12,expense,transport,Local transport,25000
+2026-05-13,expense,education,Course payment,270000
+2026-05-13,expense,food,Breakfast,115000
+2026-05-13,expense,shopping,Personal item,580000
+2026-05-14,expense,food,Coffee and snacks,105000
+2026-05-14,expense,transport,Ride hailing,60000
+2026-05-15,expense,food,Meal outside,45000
+2026-05-15,expense,personal_care,Haircut,40000
+2026-05-15,expense,savings_transfer,Monthly savings transfer,2425000
+2026-05-15,expense,transport,Ride hailing,60000
+2026-05-16,expense,food,Breakfast,35000
+2026-05-16,expense,groceries,Fresh food and staples,150000
+2026-05-16,expense,shopping,Personal item,1095000
+2026-05-16,expense,vehicle,Vehicle maintenance,130000
+2026-05-17,expense,food,Dinner,55000
+2026-05-18,expense,food,Lunch,75000
+2026-05-18,expense,transport,Local transport,55000
+2026-05-19,expense,entertainment,Movie or event,355000
+2026-05-19,expense,food,Breakfast,100000
+2026-05-19,expense,groceries,Fresh food and staples,185000
+2026-05-19,expense,transport,Parking,15000
+2026-05-20,expense,education,Learning material,95000
+2026-05-20,expense,food,Lunch,45000
+2026-05-20,expense,transport,Parking,50000
+2026-05-21,expense,food,Coffee and snacks,40000
+2026-05-22,expense,food,Lunch,85000
+2026-05-22,expense,groceries,Household supplies,350000
+2026-05-22,expense,transport,Ride hailing,25000
+2026-05-23,expense,food,Breakfast,35000
+2026-05-23,expense,groceries,Household supplies,350000
+2026-05-24,income,bonus,Performance bonus,2650000
+2026-05-24,expense,food,Dinner,65000
+2026-05-24,expense,personal_care,Haircut,55000
+2026-05-25,expense,food,Meal outside,30000
+2026-05-25,expense,gifts_donations,Family support,295000
+2026-05-25,expense,groceries,Household supplies,335000
+2026-05-26,expense,food,Breakfast,60000
+2026-05-27,expense,food,Coffee and snacks,95000
+2026-05-27,expense,shopping,Personal item,980000
+2026-05-27,expense,transport,Parking,50000
+2026-05-28,expense,food,Coffee and snacks,35000
+2026-05-28,expense,health,Clinic visit,160000
+2026-05-29,expense,food,Lunch,50000
+2026-05-29,expense,personal_care,Toiletries,45000
+2026-05-29,expense,transport,Parking,70000
+2026-05-30,expense,food,Dinner,30000
+2026-06-01,income,salary,Monthly salary,19700000
+2026-06-01,expense,education,Learning material,580000
+2026-06-01,expense,food,Dinner,75000
+2026-06-01,expense,transport,Local transport,40000
+2026-06-02,expense,food,Meal outside,60000
+2026-06-02,expense,groceries,Weekly groceries,110000
+2026-06-02,expense,housing,Monthly housing payment,3290000
+2026-06-02,expense,personal_care,Toiletries,255000
+2026-06-02,expense,transport,Parking,40000
+2026-06-03,expense,food,Dinner,125000
+2026-06-03,expense,transport,Local transport,30000
+2026-06-03,expense,utilities,Electricity and water bill,650000
+2026-06-04,expense,food,Breakfast,100000
+2026-06-04,expense,internet_phone,Internet and phone bill,350000
+2026-06-04,expense,transport,Public transport,25000
+2026-06-05,expense,debt_repayment,Debt repayment,2245000
+2026-06-05,expense,food,Lunch,100000
+2026-06-05,expense,groceries,Household supplies,185000
+2026-06-05,expense,transport,Ride hailing,55000
+2026-06-06,expense,food,Lunch,65000
+2026-06-06,expense,personal_care,Personal care,60000
+2026-06-06,expense,subscriptions,Digital subscriptions,175000
+2026-06-07,expense,food,Coffee and snacks,60000
+2026-06-07,expense,groceries,Weekly groceries,170000
+2026-06-08,expense,bank_fees,Bank and admin fees,30000
+2026-06-08,expense,food,Meal outside,45000
+2026-06-09,expense,food,Breakfast,125000
+2026-06-09,expense,transport,Ride hailing,60000
+2026-06-09,expense,vehicle,Fuel,480000
+2026-06-10,income,freelance,Project income,1900000
+2026-06-10,expense,food,Lunch,55000
+2026-06-10,expense,groceries,Weekly groceries,230000
+2026-06-10,expense,shopping,Personal item,95000
+2026-06-10,expense,transport,Ride hailing,25000
+2026-06-11,expense,food,Meal outside,80000
+2026-06-11,expense,shopping,Personal item,115000
+2026-06-11,expense,transport,Ride hailing,45000
+2026-06-12,expense,food,Meal outside,95000
+2026-06-12,expense,transport,Public transport,25000
+2026-06-13,expense,education,Book,450000
+2026-06-13,expense,entertainment,Streaming top up,350000
+2026-06-13,expense,food,Meal outside,45000
+2026-06-13,expense,shopping,Online shopping,860000
+2026-06-14,expense,entertainment,Hobby activity,455000
+2026-06-15,expense,food,Meal outside,50000
+2026-06-15,expense,savings_transfer,Monthly savings transfer,2465000
+2026-06-15,expense,transport,Local transport,50000
+2026-06-16,expense,food,Lunch,50000
+2026-06-16,expense,transport,Ride hailing,55000
+2026-06-16,expense,vehicle,Parking and tolls,455000
+2026-06-17,expense,food,Meal outside,55000
+2026-06-17,expense,groceries,Fresh food and staples,155000
+2026-06-17,expense,transport,Parking,45000
+2026-06-17,expense,vehicle,Fuel,175000
+2026-06-18,expense,education,Course payment,465000
+2026-06-18,expense,food,Coffee and snacks,45000
+2026-06-18,expense,transport,Parking,15000
+2026-06-19,expense,entertainment,Hobby activity,180000
+2026-06-19,expense,food,Meal outside,50000
+2026-06-19,expense,transport,Public transport,80000
+2026-06-20,income,reimbursement,Expense reimbursement,500000
+2026-06-20,expense,gifts_donations,Family support,90000
+2026-06-21,expense,food,Dinner,45000
+2026-06-21,expense,shopping,Household item,140000
+2026-06-22,expense,food,Dinner,55000
+2026-06-22,expense,transport,Local transport,50000
+2026-06-23,expense,entertainment,Hangout,105000
+2026-06-23,expense,food,Dinner,30000
+2026-06-23,expense,transport,Local transport,50000
+2026-06-24,expense,food,Dinner,60000
+2026-06-24,expense,groceries,Daily supplies,155000
+2026-06-24,expense,transport,Public transport,35000
+2026-06-24,expense,vehicle,Vehicle maintenance,380000
+2026-06-25,expense,food,Meal outside,70000
+2026-06-25,expense,transport,Local transport,20000
+2026-06-26,expense,food,Meal outside,100000
+2026-06-26,expense,transport,Public transport,15000
+2026-06-27,expense,food,Meal outside,100000
+2026-06-27,expense,health,Medicine,705000
+2026-06-27,expense,miscellaneous,Unplanned item,80000
+2026-06-28,expense,food,Meal outside,75000
+2026-06-28,expense,groceries,Fresh food and staples,140000
+2026-06-28,expense,health,Clinic visit,880000
+2026-06-28,expense,personal_care,Personal care,85000
+2026-06-29,expense,entertainment,Movie or event,75000
+2026-06-29,expense,food,Coffee and snacks,70000
+2026-06-29,expense,transport,Parking,60000
+2026-06-30,expense,food,Dinner,30000
+2026-06-30,expense,vehicle,Parking and tolls,175000
